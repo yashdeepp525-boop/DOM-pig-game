@@ -3,7 +3,7 @@
 A fun two-player dice game built with **HTML, CSS, and JavaScript**. Players take turns rolling a dice to accumulate points. Rolling a **1** resets the current score and passes the turn, while choosing to **Hold** adds the current score to the total. The first player to reach **100 points** wins!  
 
 ## Play the Game  
- [Play Now]([(https://yashdeepp525-boop.github.io/DOM-pig-game/)])  
+ [Play Now][(https://yashdeepp525-boop.github.io/DOM-pig-game/)]  
 
 
 ## Features  
